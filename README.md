@@ -20,6 +20,17 @@ Needs Windows 10 or 11 (64-bit). Download one of these:
 
 The builds are not code-signed yet. The first time you run one, Windows SmartScreen may say "Windows protected your PC". Click **More info ▸ Run anyway**.
 
+## Mac
+
+Needs macOS 12 or later. Download the one for your Mac (Apple menu ▸ **About This Mac** shows the chip):
+
+- **`TallyFire-Mac-<version>-arm64.dmg`** for Apple silicon (M1 and newer).
+- **`TallyFire-Mac-<version>-x64.dmg`** for Intel Macs.
+
+Open the .dmg and drag TallyFire to Applications. The builds are not notarised yet. The first time you open TallyFire, macOS says it can't check it for malicious software. Click **Done**, then open **System Settings ▸ Privacy & Security**, scroll down and click **Open Anyway**. If macOS asks whether TallyFire may accept incoming network connections, click **Allow**, or the mixer's tally can't get through.
+
+On a Mac, the keyboard shortcuts use ⌘ instead of Ctrl.
+
 ## Getting started
 
 The first time you start TallyFire, a two-step wizard asks which mixer, protocol and port you use. Cameras then appear on the **Live** page automatically as the mixer sends tally. Add the devices you want to control, then add rules saying what to send when each camera goes On Air, to Preview, or Off.

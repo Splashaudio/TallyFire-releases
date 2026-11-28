@@ -2,7 +2,9 @@
   "version": "0.4.2",
   "notes": "Settings tab with light and dark themes.",
   "download": {
-    "windows": "https://github.com/Splashaudio/TallyFire-releases/releases/download/v0.4.2/TallyFire-Setup-0.4.2.exe"
+    "windows": "https://github.com/Splashaudio/TallyFire-releases/releases/download/v0.4.2/TallyFire-Setup-0.4.2.exe",
+    "mac-arm64": "https://github.com/Splashaudio/TallyFire-releases/releases/download/v0.4.2/TallyFire-Mac-0.4.2-arm64.dmg",
+    "mac-x64": "https://github.com/Splashaudio/TallyFire-releases/releases/download/v0.4.2/TallyFire-Mac-0.4.2-x64.dmg"
   },
   "page": "https://github.com/Splashaudio/TallyFire-releases/releases/latest"
 }

@@ -1,8 +1,8 @@
 {
-  "version": "0.4.2",
-  "notes": "Settings tab with light and dark themes.",
+  "version": "0.4.3",
+  "notes": "Update notices, and a link to support TallyFire.",
   "download": {
-    "windows": "https://github.com/Splashaudio/TallyFire-releases/releases/download/v0.4.2/TallyFire-Setup-0.4.2.exe"
+    "windows": "https://github.com/Splashaudio/TallyFire-releases/releases/download/v0.4.3/TallyFire-Setup-0.4.3.exe"
   },
   "page": "https://github.com/Splashaudio/TallyFire-releases/releases/latest"
 }

@@ -35,6 +35,21 @@ On a Mac, the keyboard shortcuts use ⌘ instead of Ctrl.
 
 The first time you start TallyFire, a two-step wizard asks which mixer, protocol and port you use. Cameras then appear on the **Live** page automatically as the mixer sends tally. Add the devices you want to control, then add rules saying what to send when each camera goes On Air, to Preview, or Off.
 
+## Tally lights (M5Stick)
+
+Want a red ON AIR light on each camera? Use an **M5Stack StickS3** running [M5 Tally Light](https://github.com/Splashaudio/M5_Tally_light). It's a small WiFi tally light that TallyFire controls with OSC. Its [web installer](https://splashaudio.github.io/M5_Tally_light/) sets it up from Chrome or Edge, and you set up its WiFi from your phone.
+
+To connect a Stick:
+
+1. Press the Stick's front button to see its IP address.
+2. In TallyFire, open **Devices** and add a device: **OSC** over **UDP**, the Stick's IP address, port **8000**.
+3. On **Rules**, add rules for that camera:
+   - When it goes **On Air**, send OSC `/tally/onair` to the Stick.
+   - When it goes **Off**, send `/tally/off`.
+   - When it goes to **Preview**, send `/tally/preview` (the Stick stays dark on preview).
+
+Use one Stick per camera. Each one needs its own device and rules.
+
 ## Projects
 
 Use the project menu at the top left (it shows the project's name):

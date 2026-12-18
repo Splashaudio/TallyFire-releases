@@ -27,7 +27,7 @@ Needs macOS 12 or later. Download the one for your Mac (Apple menu ▸ **About T
 - **`TallyFire-Mac-<version>-arm64.dmg`** for Apple silicon (M1 and newer).
 - **`TallyFire-Mac-<version>-x64.dmg`** for Intel Macs.
 
-Open the .dmg and drag TallyFire to Applications. The builds are not notarised yet. The first time you open TallyFire, macOS says it can't check it for malicious software. Click **Done**, then open **System Settings ▸ Privacy & Security**, scroll down and click **Open Anyway**. If macOS asks whether TallyFire may accept incoming network connections, click **Allow**, or the mixer's tally can't get through.
+Open the .dmg and drag TallyFire to Applications. The Mac builds are signed and notarised by Apple, so TallyFire opens like any other Mac app. If macOS asks whether TallyFire may accept incoming network connections, click **Allow**, or the mixer's tally can't get through.
 
 On a Mac, the keyboard shortcuts use ⌘ instead of Ctrl.
 
